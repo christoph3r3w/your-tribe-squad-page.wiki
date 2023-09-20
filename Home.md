@@ -1,4 +1,5 @@
-> ✨ Christopher ✨ Danique ✨ Misah ✨ <br>
+> ### ✨ Dreamteam ✨
+> ✨ Christopher ✨ Danique ✨ Misah ✨ 
 >
 > ### De opdacht 
 > Ontwerp en maak met je team een squadpagina met HTML, CSS en Javascript. <br>
