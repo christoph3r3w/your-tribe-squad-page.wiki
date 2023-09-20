@@ -11,3 +11,10 @@
 > * Samenwerken in een team.
 > * In een team de development-lifecycle toepassen.
 > * Een definitieve squadpagina maken waarin alle visitekaartjes van de squad samen komen.
+>
+> ### Wiki onderdelen
+> * Home
+> * [Development lifecycle](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Development-lifecycle )
+> * Team canvas
+> * [Samenwerking](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Samenwerking)
+> * [Schetsen](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Schetsen)
