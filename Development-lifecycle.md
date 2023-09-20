@@ -6,7 +6,7 @@ Nu de praktische zaken geregeld zijn, beginnen wij aan ons designproces en dat d
 ![Screenshot 2023-09-20 at 20 39 23](https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/a7fcfaf1-7a8e-47ed-9b2a-5854e7d96c12)
 
 ## Ontwerpen
-* Alle schetsen: 
+* Alle schetsen: [Schetsen](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Schetsen)
 
 Na een goede brainstormsessie is het tijd om te gaan schetsen. Wij beginnen met het simpel schetsen van onze eerste ideeën:
 ![IMG_0318 2](https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/1ca46414-ec25-4243-b240-e5ab64900b20)
