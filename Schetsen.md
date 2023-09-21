@@ -8,6 +8,7 @@
 
 ## Breakdownschets - desktop
 <img width="481" alt="Screenshot 2023-09-15 at 10 04 25" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/307db577-707b-4cb7-8eae-a70cea9c542a">
-<img width="719" alt="Screenshot 2023-09-15 at 10 04 38" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/341a526d-68e9-457f-8a22-b6e792ce68fc">
+
+![269423169-3beba16a-d7ff-4a31-a72a-48c1c4150f79](https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/15be759e-92b8-47f2-be8e-0381e7cea50d)
 
 
