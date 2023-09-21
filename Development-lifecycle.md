@@ -8,17 +8,38 @@ Nu de praktische zaken geregeld zijn, beginnen wij aan ons designproces en dat d
 ## Ontwerpen
 * Alle schetsen: [Schetsen](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Schetsen)
 
-
-
 Na een goede brainstormsessie is het tijd om te gaan schetsen. Wij beginnen met het simpel schetsen van onze eerste ideeën:
 ![IMG_0318 2](https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/1ca46414-ec25-4243-b240-e5ab64900b20)
-![WhatsApp Image 2023-09-12 at 12 21 30](https://github.com/christoph3r3w/your-tribe-squad-page/assets/144007933/cdff44b2-3865-4f8a-96ef-f2057d76bf32)
-![WhatsApp Image 2023-09-12 at 12 21 31](https://github.com/christoph3r3w/your-tribe-squad-page/assets/144007933/94464daf-685f-483f-ac2b-b2f1bd38a88e)
-![WhatsApp Image 2023-09-11 at 11 39 30](https://github.com/christoph3r3w/your-tribe-squad-page/assets/144007933/efea5055-15e7-431e-98fa-58946eb380cc)
 
 Met al deze schetsen gaan wij weer brainstormen en krijgen wij steeds betere ideeën waar wij op verder gaan bouwen. Uiteindelijk kiezen wij voor een specifieke schets om mee verder te gaan. <br>
 Wij gaan aan de gang met breakdown schetsen en het verdere ontwerp:
-<img width="719" alt="Screenshot 2023-09-15 at 10 04 38" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/86b3a2cf-b204-4d1f-a6d9-214e6ad7618d">
+
 ![IMG_4633](https://github.com/christoph3r3w/your-tribe-squad-page/assets/144007933/3beba16a-d7ff-4a31-a72a-48c1c4150f79)
+
+Na al het schetsen, gebruiken wij Figma om ons design vorm te geven.
+
+<img width="290" alt="Screenshot 2023-09-21 at 10 00 10" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/9c379197-7d50-4721-9202-243cdfc18b4c">
+<img width="174" alt="Screenshot 2023-09-21 at 10 00 16" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/f71db87e-5031-44ac-9172-7dd8d47c368b">
+
+
 ## Bouwen
+Nu wij onze vormgeving rond hebben, is het tijd om de website te gaan bouwen in Visual Studio Code. Tijdens de analyse hebben wij al met elkaar besproken wat iedereens ervaring is in het coderen en nu het design rond is, gaan wij bepalen hoe wij het bouwen gaan verdelen. ZO gaat Christopher beginnen met het maken van de lay-out, Danique begint met het zoeken en maken van de tekst bovenaan de pagina, Misah gaat beginnen met het verzamelen van alle benodigde informatie van de studenten. Tijdens dit bouwproces heeft iedereen zich verder bezig gehouden met het uiterlijk van de squad pagina en daarnaast heeft iedereen zijn eigen onderdeel: Zo is Misah druk met de light modus en buttons, Christopher is hard aan het werk met de lay-out en Danique is aan het stoeien met javascript voor een typewriter effect en zorgt voor de root. 
+
+<img width="353" alt="Screenshot 2023-09-21 at 10 16 33" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/1395ae18-ae3f-4ade-868b-357c4835895b">
+<img width="378" alt="Screenshot 2023-09-21 at 10 18 47" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/a2d3e14e-134f-4a4f-91b2-492e891b490e">
+<img width="366" alt="Screenshot 2023-09-21 at 10 20 40" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/c3ad35f4-bafd-4211-b643-34a3dfc45c38">
+
+
+
+## Integreren
+
+Wij hebben alle aanpassingen in de code van de pagina geïntegreerd naar Github. Met behulp van commits hebben we die gepushed naar de main branch zodat iedereen toegang heeft tot de laatste versie van de code. Wanneer iemand een nieuwere versie ziet, moet die de laatste versie pullen. Wij hebben goede communicatie voor wij een nieuwe versie online gaan zetten om eventuele fouten te voorkomen. 
+
+<img width="242" alt="Screenshot 2023-09-21 at 10 22 29" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/550b0da9-897c-4481-92ca-5ccb973a3110">
+
+## Testen
+
+
+
+
 
