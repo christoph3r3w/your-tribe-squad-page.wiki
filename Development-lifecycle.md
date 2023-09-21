@@ -41,7 +41,9 @@ Wij hebben alle aanpassingen in de code van de pagina geïntegreerd naar Github.
 Voor wij onze versie van de code committen op Github testen wij of het stuk waar we dan aan werken, ook echt werkt. Ook controleerde wij gezamelijk elke ochtend de pagina om te zien of alles nog werkte zoals de bedoeling was. Wij testen snelheid van de pagina via Google PageSpeed Ingsights. <br>
 <img width="446" alt="Screenshot 2023-09-21 at 10 45 48" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/4d6fbeb2-beb3-4171-8863-52d007ef92bd">
 
-Wij zijn er hier achter gekomen dat een aantal foto's een heel groot bestand hebben, waardoor de pagina flink wordt vertraagd en weten dus dat wij dit moeten oplossen. 
+Wij zijn er hier achter gekomen dat een aantal foto's een heel groot bestand hebben. Na dit op te lossen was de score super goed.
+
+![Screenshot_2023-09-21_141935](https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/295b739a-e0d1-4294-ac7f-d3696fd27923)
 
 
 
