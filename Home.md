@@ -15,6 +15,6 @@
 > ### Wiki onderdelen
 > * Home
 > * [Development lifecycle](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Development-lifecycle )
-> * Team canvas
+> * [Team canvas](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Team-canvas)
 > * [Samenwerking](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Samenwerking)
 > * [Schetsen](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Schetsen)
