@@ -1,4 +1,5 @@
 # Team samenwerking
+[**Team canvas**](https://github.com/christoph3r3w/your-tribe-squad-page/wiki/Team-canvas)
 ### Hoe ging de samenwerking?
 De samenwerking is goed verlopen. Wij hebben gewerkt met een gestuctureerde planning, zodat het voor iedereen duidelijk was wat er moest gebeuren. We hebben gebruik gemaakt van ieder zijn sterkte punten en elkaar geholpen als een ander dat nodig had.
 We hebben allemaal adhd en hierdoor begrijpen wij elkaar, maar wat daarmee vooral heeft geholpen is eerlijkheid. Namelijk aangegeven als iets niet werkt, of als je een keer gewoon moeite hebt met concentratie. En in dit groepje was het ook oke om hier eerlijk over te zijn, omdat dat geaccepteerd werd.
