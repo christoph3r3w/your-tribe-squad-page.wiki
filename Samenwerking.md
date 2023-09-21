@@ -24,13 +24,20 @@ _Danique_: Probeer je geschreven code iets netter te maken en houden, zodat dit 
 ## Feedback Misah
 ### Wat Ging goed?
 _Danique_: Door de ervaring die je al hebt met design, kan je heel duidelijk maken met schetsen en figma hoe de ideeën omgezet kunnen worden naar een ‘echt’ iets en je bent ook gedreven om de code hiervoor te leren.
+_Christopher_: I think she did a good job at creating the visual language that we used for the website. She brought excitement to the team but also took her time to understand how things works and with that knowledge applied some key features to the project
 
 ### Wat kan beter?
 _Danique_: de verdeling in dit groepje was zo dat ik op de punten dat wij samenwerkte (zoals communicatie) geen verbeterpunten heb, omdat dit gewoon heel goed is gegaan. 
+
+_Christopher_: I would say prepare yourself mentally to focus, by making sure there is no distraction before hand or during crucial moment of work. 
 
 ## Feedback Danique
 ### Wat Ging goed?
 _Misah_: Super tof dat je ook je stem kan gebruiken, bijvoorbeeld wanneer we afdwalen van een punt waar we mee bezig bent. Ons erop herinnert van HEY back to earth. 
 
+_Christopher_: she did a good job at leading us in a neat way throughout this project. She understands concept quickly and knows how to apply them well and neatly. Her organizational skill helped us have a confident and solid start since the beginning.
+
 ### Wat kan beter?
 _Misah_: Door onze samenwerking heb ik wij elkaar niet echt gekruist, waardoor wij dus eigenlijk geen ruimte of tijd hadden om überhaupt een “conflict/verbeter punt” te creëren. Want onze communicatie over de samenwerking en taken verdeling was top (stand up every morning).
+
+_Christopher_: I would say prepare yourself mentally to focus, by making sure there is no distraction before hand or during crucial moment of work. 
