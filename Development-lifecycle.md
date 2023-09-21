@@ -38,7 +38,7 @@ Wij hebben alle aanpassingen in de code van de pagina geïntegreerd naar Github.
 <img width="242" alt="Screenshot 2023-09-21 at 10 22 29" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/550b0da9-897c-4481-92ca-5ccb973a3110">
 
 ## Testen
-Voor wij onze versie van de code committen op Github testen wij of het stuk waar we dan aan werken, ook echt werkt. Ook controleerde wij gezamelijk elke ochtend de pagina om te zien of alles nog werkte zoals de bedoeling was. Wij testen de pagina via Google PageSpeed Ingsights. 
+Voor wij onze versie van de code committen op Github testen wij of het stuk waar we dan aan werken, ook echt werkt. Ook controleerde wij gezamelijk elke ochtend de pagina om te zien of alles nog werkte zoals de bedoeling was. Wij testen snelheid van de pagina via Google PageSpeed Ingsights. <br>
 <img width="446" alt="Screenshot 2023-09-21 at 10 45 48" src="https://github.com/christoph3r3w/your-tribe-squad-page/assets/128936068/4d6fbeb2-beb3-4171-8863-52d007ef92bd">
 
 Wij zijn er hier achter gekomen dat een aantal foto's een heel groot bestand hebben, waardoor de pagina flink wordt vertraagd en weten dus dat wij dit moeten oplossen. 
