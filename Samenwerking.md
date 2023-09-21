@@ -8,7 +8,8 @@ We hebben allemaal adhd en hierdoor begrijpen wij elkaar, maar wat daarmee voora
 We zijn uitgedaagd, want iedereen heeft de development lifecycle doorlopen, nieuwe dingen geleerd. Wij zijn de uitdaging aangegaan en iedereen heeft ook zelf verantwoording genomen om uitgedaagd te worden. (dingen uitzoeken, coderen waar je bv niks van af weet). Wij vinden dat we deze overwinning hebben behaald omdat wij een pagina hebben waar we trots op kunnen zijn!
 
 ### Wat kan volgende keer beter?
-Voordat je op school komt al mentaal voorbereid zijn voor die dag, dat je aankomt en al wel in de HYPERFOCUS bent. Dat je tijdens het check-in moment tegen de rest kan vertellen wat je hebt gedaan en in grote lijnen al weet wat je die dag kan doen. 
+Voordat je op school komt al mentaal voorbereid zijn voor die dag, dat je aankomt en al wel in de HYPERFOCUS bent. Dat je tijdens het check-in moment tegen de rest kan vertellen wat je hebt gedaan en in grote lijnen al weet wat je die dag kan doen. Weten hoe we een productieve ruimte voor elkaar kunnen creëren.
+
 
 ## Feedback Christopher
 ### Wat Ging goed?
@@ -21,6 +22,7 @@ _Misah_: Soms wanneer we ergens tegenaan lopen, kunnen we een beetje doordraaien
 
 _Danique_: Probeer je geschreven code iets netter te maken en houden, zodat dit overzichtelijker is voor andere die deze code lezen.
 
+
 ## Feedback Misah
 ### Wat Ging goed?
 _Danique_: Door de ervaring die je al hebt met design, kan je heel duidelijk maken met schetsen en figma hoe de ideeën omgezet kunnen worden naar een ‘echt’ iets en je bent ook gedreven om de code hiervoor te leren.
@@ -32,6 +34,7 @@ _Danique_: de verdeling in dit groepje was zo dat ik op de punten dat wij samenw
 
 _Christopher_: I would say prepare yourself mentally to focus, by making sure there is no distraction before hand or during crucial moment of work. 
 
+
 ## Feedback Danique
 ### Wat Ging goed?
 _Misah_: Super tof dat je ook je stem kan gebruiken, bijvoorbeeld wanneer we afdwalen van een punt waar we mee bezig bent. Ons erop herinnert van HEY back to earth. 
@@ -41,4 +44,4 @@ _Christopher_: she did a good job at leading us in a neat way throughout this pr
 ### Wat kan beter?
 _Misah_: Door onze samenwerking heb ik wij elkaar niet echt gekruist, waardoor wij dus eigenlijk geen ruimte of tijd hadden om überhaupt een “conflict/verbeter punt” te creëren. Want onze communicatie over de samenwerking en taken verdeling was top (stand up every morning).
 
-_Christopher_: I would say prepare yourself mentally to focus, by making sure there is no distraction before hand or during crucial moment of work. 
+_Christopher_: I would say prepare yourself mentally to focus, so that you can focus during crucial moment of work even if there are a lot of prikkels around you.
