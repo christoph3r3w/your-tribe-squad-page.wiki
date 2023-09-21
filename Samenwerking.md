@@ -24,6 +24,7 @@ _Danique_: Probeer je geschreven code iets netter te maken en houden, zodat dit 
 ## Feedback Misah
 ### Wat Ging goed?
 _Danique_: Door de ervaring die je al hebt met design, kan je heel duidelijk maken met schetsen en figma hoe de ideeën omgezet kunnen worden naar een ‘echt’ iets en je bent ook gedreven om de code hiervoor te leren.
+
 _Christopher_: I think she did a good job at creating the visual language that we used for the website. She brought excitement to the team but also took her time to understand how things works and with that knowledge applied some key features to the project
 
 ### Wat kan beter?
